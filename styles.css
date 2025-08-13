@@ -1,0 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --light-bg: #e0e5ec;
+    --light-shadow-dark: rgba(163, 177, 198, 0.6);
+    --light-shadow-light: rgba(255, 255, 255, 0.5);
+    
+    --dark-bg: #202327;
+    --dark-shadow-dark: rgba(0, 0, 0, 0.5);
+    --dark-shadow-light: rgba(255, 255, 255, 0.05);
+    
+    --accent-color: #4f46e5;
+    --accent-color-dark: #3730a3;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.font-geist-mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}
+
+/* Light Mode Styles */
+.neu-element {
+    background: var(--light-bg);
+    box-shadow: 
+        8px 8px 15px var(--light-shadow-dark),
+        -8px -8px 15px var(--light-shadow-light);
+    transition: all 0.3s ease;
+}
+
+.neu-element:hover {
+    box-shadow: 
+        10px 10px 18px var(--light-shadow-dark),
+        -10px -10px 18px var(--light-shadow-light);
+}
+
+.neu-concave {
+    background: var(--light-bg);
+    box-shadow: 
+        inset 5px 5px 10px var(--light-shadow-dark),
+        inset -5px -5px 10px var(--light-shadow-light);
+}
+
+.neu-button {
+    background: var(--light-bg);
+    box-shadow: 
+        5px 5px 10px var(--light-shadow-dark),
+        -5px -5px 10px var(--light-shadow-light);
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.neu-button:hover {
+    box-shadow: 
+        6px 6px 12px var(--light-shadow-dark),
+        -6px -6px 12px var(--light-shadow-light);
+}
+
+.neu-button:active, .neu-button-pressed {
+    background: var(--light-bg);
+    box-shadow: 
+        inset 5px 5px 10px var(--light-shadow-dark),
+        inset -5px -5px 10px var(--light-shadow-light);
+}
+
+.neu-button-accent {
+    background: var(--accent-color);
+    color: white;
+    box-shadow: 
+        5px 5px 10px var(--light-shadow-dark),
+        -5px -5px 10px var(--light-shadow-light);
+    transition: all 0.2s ease;
+}
+
+.neu-button-accent:hover {
+    background: var(--accent-color-dark);
+}
+
+.neu-button-accent:active {
+    box-shadow: 
+        inset 3px 3px 6px rgba(0, 0, 0, 0.2),
+        inset -3px -3px 6px rgba(255, 255, 255, 0.1);
+}
+
+.neu-circle {
+    background: var(--light-bg);
+    border-radius: 50%;
+    box-shadow: 
+        5px 5px 10px var(--light-shadow-dark),
+        -5px -5px 10px var(--light-shadow-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.neu-circle:hover {
+    box-shadow: 
+        6px 6px 12px var(--light-shadow-dark),
+        -6px -6px 12px var(--light-shadow-light);
+}
+
+.neu-circle:active {
+    box-shadow: 
+        inset 3px 3px 6px var(--light-shadow-dark),
+        inset -3px -3px 6px var(--light-shadow-light);
+}
+
+/* Switch styles */
+.neu-switch {
+    position: relative;
+    width: 50px;
+    height: 30px;
+}
+
+.neu-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--light-bg);
+    box-shadow: 
+        inset 3px 3px 6px var(--light-shadow-dark),
+        inset -3px -3px 6px var(--light-shadow-light);
+    transition: .4s;
+}
+
+.neu-slider:before {
+    position: absolute;
+    content: "";
+    height: 22px;
+    width: 22px;
+    left: 4px;
+    bottom: 4px;
+    background: var(--light-bg);
+    box-shadow: 
+        3px 3px 6px var(--light-shadow-dark),
+        -3px -3px 6px var(--light-shadow-light);
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .neu-slider:before {
+    transform: translateX(20px);
+    background: var(--accent-color);
+}
+
+/* Tab styles */
+.neu-tab {
+    background: transparent;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.neu-tab-active {
+    background: var(--light-bg);
+    border: none;
+    box-shadow: 
+        3px 3px 6px var(--light-shadow-dark),
+        -3px -3px 6px var(--light-shadow-light);
+    transition: all 0.3s ease;
+}
+
+/* Slider */
+.neu-slider-container {
+    background: var(--light-bg);
+    box-shadow: 
+        inset 3px 3px 6px var(--light-shadow-dark),
+        inset -3px -3px 6px var(--light-shadow-light);
+}
+
+.neu-slider-progress {
+    background: var(--accent-color);
+    box-shadow: 
+        3px 3px 6px rgba(0, 0, 0, 0.1),
+        -3px -3px 6px rgba(255, 255, 255, 0.1);
+}
+
+.neu-slider-thumb {
+    width: 18px;
+    height: 18px;
+    background: var(--light-bg);
+    border-radius: 50%;
+    box-shadow: 
+        3px 3px 6px var(--light-shadow-dark),
+        -3px -3px 6px var(--light-shadow-light);
+    transform: translateY(-50%);
+    top: 50%;
+    cursor: pointer;
+}
+
+/* Dark Mode Styles */
+.dark .neu-element {
+    background: var(--dark-bg);
+    box-shadow: 
+        8px 8px 15px var(--dark-shadow-dark),
+        -8px -8px 15px var(--dark-shadow-light);
+}
+
+.dark .neu-element:hover {
+    box-shadow: 
+        10px 10px 18px var(--dark-shadow-dark),
+        -10px -10px 18px var(--dark-shadow-light);
+}
+
+.dark .neu-concave {
+    background: var(--dark-bg);
+    box-shadow: 
+        inset 5px 5px 10px var(--dark-shadow-dark),
+        inset -5px -5px 10px var(--dark-shadow-light);
+}
+
+.dark .neu-button, .dark .neu-button-pressed {
+    background: var(--dark-bg);
+}
+
+.dark .neu-button {
+    box-shadow: 
+        5px 5px 10px var(--dark-shadow-dark),
+        -5px -5px 10px var(--dark-shadow-light);
+}
+
+.dark .neu-button:hover {
+    box-shadow: 
+        6px 6px 12px var(--dark-shadow-dark),
+        -6px -6px 12px var(--dark-shadow-light);
+}
+
+.dark .neu-button:active, .dark .neu-button-pressed {
+    box-shadow: 
+        inset 5px 5px 10px var(--dark-shadow-dark),
+        inset -5px -5px 10px var(--dark-shadow-light);
+}
+
+.dark .neu-circle {
+    background: var(--dark-bg);
+    box-shadow: 
+        5px 5px 10px var(--dark-shadow-dark),
+        -5px -5px 10px var(--dark-shadow-light);
+}
+
+.dark .neu-circle:hover {
+    box-shadow: 
+        6px 6px 12px var(--dark-shadow-dark),
+        -6px -6px 12px var(--dark-shadow-light);
+}
+
+.dark .neu-circle:active {
+    box-shadow: 
+        inset 3px 3px 6px var(--dark-shadow-dark),
+        inset -3px -3px 6px var(--dark-shadow-light);
+}
+
+.dark .neu-slider {
+    background: var(--dark-bg);
+    box-shadow: 
+        inset 3px 3px 6px var(--dark-shadow-dark),
+        inset -3px -3px 6px var(--dark-shadow-light);
+}
+
+.dark .neu-slider:before {
+    background: var(--dark-bg);
+    box-shadow: 
+        3px 3px 6px var(--dark-shadow-dark),
+        -3px -3px 6px var(--dark-shadow-light);
+}
+
+.dark .neu-tab-active {
+    background: var(--dark-bg);
+    box-shadow: 
+        3px 3px 6px var(--dark-shadow-dark),
+        -3px -3px 6px var(--dark-shadow-light);
+}
+
+.dark .neu-slider-container {
+    background: var(--dark-bg);
+    box-shadow: 
+        inset 3px 3px 6px var(--dark-shadow-dark),
+        inset -3px -3px 6px var(--dark-shadow-light);
+}
+
+.dark .neu-slider-thumb {
+    background: var(--dark-bg);
+    box-shadow: 
+        3px 3px 6px var(--dark-shadow-dark),
+        -3px -3px 6px var(--dark-shadow-light);
+}
+
+/* Animation for buttons */
+@keyframes press {
+    0% {
+        box-shadow: 
+            5px 5px 10px var(--light-shadow-dark),
+            -5px -5px 10px var(--light-shadow-light);
+    }
+    100% {
+        box-shadow: 
+            inset 5px 5px 10px var(--light-shadow-dark),
+            inset -5px -5px 10px var(--light-shadow-light);
+    }
+}
+
+@keyframes release {
+    0% {
+        box-shadow: 
+            inset 5px 5px 10px var(--light-shadow-dark),
+            inset -5px -5px 10px var(--light-shadow-light);
+    }
+    100% {
+        box-shadow: 
+            5px 5px 10px var(--light-shadow-dark),
+            -5px -5px 10px var(--light-shadow-light);
+    }
+}
+
+.dark @keyframes press {
+    0% {
+        box-shadow: 
+            5px 5px 10px var(--dark-shadow-dark),
+            -5px -5px 10px var(--dark-shadow-light);
+    }
+    100% {
+        box-shadow: 
+            inset 5px 5px 10px var(--dark-shadow-dark),
+            inset -5px -5px 10px var(--dark-shadow-light);
+    }
+}
+
+.dark @keyframes release {
+    0% {
+        box-shadow: 
+            inset 5px 5px 10px var(--dark-shadow-dark),
+            inset -5px -5px 10px var(--dark-shadow-light);
+    }
+    100% {
+        box-shadow: 
+            5px 5px 10px var(--dark-shadow-dark),
+            -5px -5px 10px var(--dark-shadow-light);
+    }
+}
+
+.animated-press {
+    animation: press 0.2s forwards;
+}
+
+.animated-release {
+    animation: release 0.2s forwards;
+}
